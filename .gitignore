@@ -28,4 +28,6 @@ ts-debug.log*
 # vercel
 .vercel
 
+
+
 .next
